@@ -1,0 +1,207 @@
+---
+title: ""
+author: ""
+date: ""
+output:
+  pdf_document:
+    latex_engine: xelatex
+    keep_tex: true
+    number_sections: false
+    includes:
+      in_header: preamble.tex
+fontsize: 11pt
+geometry:
+  - top=1.8cm
+  - bottom=1.8cm
+  - left=1.5cm
+  - right=1.5cm
+---
+
+\begin{center}
+{\Huge\bfseries\color{heading} HÉCTOR GARRIDO HENRÍQUEZ}\\[6pt]
+{\large\color{accent} DATA SCIENTIST \textbullet{} MACHINE LEARNING \textbullet{} ECONOMETRÍA APLICADA}\\[10pt]
+
+\faMapMarker*\hspace{3pt}Santiago, Chile \quad
+\faPhone*\hspace{3pt}+56 9 4235 3973 \quad
+\faEnvelope\hspace{3pt}\href{mailto:hectorgarridohenriquez@gmail.com}{hectorgarridohenriquez@gmail.com}\\[3pt]
+\faLinkedin\hspace{3pt}\href{https://www.linkedin.com/in/hectorgarridohenriquez}{linkedin.com/in/hectorgarridohenriquez}
+\end{center}
+
+\vspace{0.6em}
+
+\section{Perfil Profesional}
+
+Profesional con más de diez años de experiencia integrando ciencia de datos, econometría y estadística aplicada
+para el análisis y soporte de decisiones en el sector público y la academia. He desarrollado modelos predictivos
+basados en machine learning para mejorar pronósticos y sistemas de apoyo a decisiones, así como modelos
+econométricos orientados a identificar relaciones causales y comprender los mecanismos subyacentes a fenómenos
+económicos y sociales.
+
+Poseo dominio avanzado de R, Python y SQL, y experiencia en el diseño de pipelines analíticos reproducibles y
+escalables, alineados con buenas prácticas de ingeniería de datos. Mi trayectoria
+combina investigación académica, docencia universitaria y trabajo aplicado, actuando como puente entre el
+análisis riguroso y su implementación operativa en estudios, indicadores y políticas públicas.
+
+
+\vspace{0.4em}
+
+% Separación de columnas (evita sensación de solapamiento al imprimir)
+\setlength{\columnsep}{1.8em}
+\begin{paracol}{2}
+
+\section{Habilidades Técnicas}
+
+\subsection{Lenguajes \& Herramientas}
+
+\cvskill{R}{5}
+\cvskill{Python}{5}
+\cvskill{SQL}{4}
+\cvskill{Git / GitHub / Azure Devops}{3}
+\cvskill{Power BI}{3}
+\cvskill{Google Cloud Platform}{2}
+\cvskill{Docker}{2}
+
+
+\vspace{0.35em}
+
+\subsection{Paquetes del ecosistema R}
+\cvtag{tidyverse} \cvtag{data.table} \cvtag{ggplot2} \cvtag{plotly} \cvtag{Shiny} \cvtag{R6} \cvtag{devtools} \cvtag{roxygen2} \cvtag{testthat} \cvtag{Rmarkdown} \cvtag{knitr} \cvtag{DBI} \cvtag{odbc} \cvtag{glue} \cvtag{bigqueryr} \cvtag{sparklyr} \cvtag{future} \cvtag{furrr} \cvtag{caret} \cvtag{randomForest} \cvtag{forecast} \cvtag{prophet} \cvtag{plm} \cvtag{vars} \cvtag{AER} \cvtag{survey}
+
+
+\vspace{0.35em}
+
+\subsection{Paquetes del ecosistema Python}
+\cvtag{pandas} \cvtag{numpy} \cvtag{scikit-learn} \cvtag{statsmodels} \cvtag{TensorFlow} \cvtag{PyTorch} \cvtag{transformers} \cvtag{sentence-transformers} \cvtag{google-generativeai} \cvtag{onnx} \cvtag{onnxruntime} \cvtag{scrapy} \cvtag{selenium} \cvtag{Django} \cvtag{DRF} \cvtag{gunicorn} \cvtag{Airflow} \cvtag{fastAPI}
+
+
+\vspace{0.35em}
+
+\subsection{Bases de Datos \& Cloud}
+\cvtag{SQL Server} \cvtag{SQLite} \cvtag{PostgreSQL} \cvtag{MariaDB} \cvtag{BigQuery} \cvtag{Google Cloud Platform} \cvtag{ODBC} \cvtag{Data Warehouse} \cvtag{ETL/ELT} \cvtag{Diseño de datamarts} \cvtag{Arquitectura analítica} \cvtag{Nginx} \cvtag{Docker Compose}
+
+\subsection{Desarrollo de Software y Aplicaciones}
+\cvtag{Programación orientada a objetos} \cvtag{Arquitectura modular} \cvtag{Data Warehouse} \cvtag{Diseño de pipelines} \cvtag{APIs REST} \cvtag{Django/DRF} \cvtag{React} \cvtag{Integración frontend-backend} \cvtag{CLI / Scripting} \cvtag{Version Control} \cvtag{Testing - Calidad de Datos} \cvtag{Elaboración de paquetes en R/Python} \cvtag{Desarrollo de aplicaciones shiny} \cvtag{Prompt Engineering} \cvtag{RAG} \cvtag{Service Layer Pattern}
+
+
+
+
+\vspace{0.35em}
+
+\subsection{Métodos Analíticos}
+\begin{itemize}
+\item Econometría aplicada: modelos lineales y no lineales, variables instrumentales (IV), modelos de panel (FE/RE), modelos dinámicos, cointegración, VAR/VECM y extensiones con umbrales
+\item Modelos de elección discreta: logit y probit, conditional logit, mixed logit, heterogeneidad no observada y preferencias aleatorias
+\item Series de tiempo: ARIMA/SARIMA, modelos estructurales, forecasting multivariado y evaluación de desempeño predictivo
+\item Inferencia causal aplicada: diseños cuasi-experimentales, diferencias-en-diferencias, cohortes sintéticas y modelos hedónicos
+\item Machine Learning aplicado: modelos supervisados y no supervisados, regularización, selección de variables, validación cruzada y evaluación de modelos
+\item Procesamiento de lenguaje natural (NLP) \& GenAI: RAG con vectores semánticos (text-embedding-004), integración de modelos Gemini 2.0, búsqueda semántica y optimización de prompts
+\item Ingeniería de datos analítica: diseño de pipelines ETL/ELT reproducibles, Data Warehouse (Star Schema), validación de datos, logging y control de calidad
+\item Análisis de encuestas y datos complejos: diseño muestral, factores de expansión, imputación estadística (IPF) y validación jerárquica
+\item Desarrollo asistido por IA y Reproducibilidad: optimización de flujos con LLMs (Prompt Engineering), automatización de documentación (Document as Code) y gestión de entornos reproducibles
+\item Visualización analítica y data storytelling orientado a soporte de decisiones
+\end{itemize}
+
+
+
+\switchcolumn
+
+\section{Experiencia Profesional}
+
+\cvevent{Analista de Estudios}{Oct 2023 -- Actualidad}{Dirección de Compras y Contratación Pública}{ChileCompra}
+\begin{itemize}
+\item Diseño, implementación y mantenimiento end-to-end de pipelines analíticos y econométricos para soporte a decisiones estratégicas del sistema de compras públicas
+\item Automatización y estandarización de flujos de datos productivos mediante R, Python y SQL Server, incorporando validaciones, logging y control de calidad
+\item Integración y reconciliación de fuentes administrativas y externas (BCCh, INE, SII), definiendo esquemas de datos y coordinando su ingesta con equipos de Ingeniería de Datos
+\item Desarrollo de estudios econométricos, benchmarks internacionales e indicadores de gestión para evaluación y seguimiento de políticas públicas
+
+\item \textbf{Impacto y proyectos destacados:}
+  \begin{itemize}
+  \item Transformación de procesos analíticos manuales y exploratorios en pipelines productivos reproducibles para actualización sistemática de indicadores
+  \item Estandarización metodológica de métricas estratégicas, asegurando consistencia analítica y comparabilidad temporal en reportes institucionales
+  \item Implementación de herramientas de exploración de información estructurada y no estructurada mediante NLP y búsqueda semántica para soporte a estudios analíticos
+  \end{itemize}
+\end{itemize}
+
+\vspace{0.35em}
+
+\cvevent{Analista Mercado Laboral}{Ene 2017 -- Ene 2022}{Observatorio Laboral de Ñuble}{Universidad del Bío-Bío}
+\begin{itemize}
+\item Diseño muestral, planificación y ejecución de trabajo de campo con metodologías cuantitativas y cualitativas
+\item Análisis de microdatos de encuestas complejas (CASEN, ENE, ESI) aplicando técnicas econométricas
+\item Supervisión y capacitación de equipos de encuestadores
+\item Codificación CIUO y CIIU para encuestas ENADEL, ENADELPI
+\item Elaboración de reportes técnicos para tomadores de decisión
+\end{itemize}
+
+\vspace{0.35em}
+
+\cvevent{Asistente de Investigación}{Mar 2018 -- Ago 2018}{Magíster en Gestión de Empresas}{Universidad del Bío-Bío}
+\begin{itemize}
+\item Investigación en Economía Laboral y Economía Agraria
+\end{itemize}
+
+\vspace{0.5em}
+
+\section{Docencia Universitaria}
+
+\cvevent{Docente}{Jul 2014 -- Dic 2021}{Universidad del Bío-Bío}{}
+Asignaturas: Econometría, Estadística, Cálculo, Taller Integrado, Introducción a la Economía, Microeconomía. Carreras: Ing. Comercial, Ing. Civil Informática, Contador Público y Auditor.
+
+\vspace{0.3em}
+
+\cvevent{Docente}{Mar 2018 -- Dic 2019}{Universidad Católica de la Santísima Concepción}{}
+Asignaturas: Microeconomía, Macroeconomía, Economía Internacional. Carrera: Ing. en Administración de Empresas.
+
+\vspace{0.3em}
+
+\cvevent{Docente}{Ago 2020 -- Dic 2021}{Universidad Católica del Maule}{}
+Asignatura: Desarrollo Económico. Carrera: Trabajo Social (sedes Talca y Curicó).
+
+\end{paracol}
+
+\vspace{0.5em}
+
+\section{Educación}
+
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.5cm} X}
+2026 & \textbf{Diplomado en Machine Learning Aplicado} (en curso) -- Pontificia Universidad Católica de Chile, Educación Profesional. Formación aplicada en técnicas modernas de machine learning, orientada a modelamiento predictivo, sistemas recomendadores y despliegue de soluciones analíticas en contextos productivos. \\[4pt]
+
+2023 & \textbf{Doctorado en Economía} (no completado) -- Universidad de Chile. Programa doctoral cursado parcialmente, con énfasis en teoría económica y econometría avanzada, fortaleciendo la formación analítica y la capacidad de modelamiento causal. \\[4pt]
+
+2015 -- 2016 & \textbf{Magíster en Matemática, mención Estadística} -- Universidad del Bío-Bío. Formación rigurosa en estadística teórica y aplicada; tesis enfocada en modelos no lineales y transmisión asimétrica de precios en mercados agroalimentarios. \\[4pt]
+
+2009 -- 2013 & \textbf{Ingeniería Comercial, Lic. en Ciencias de la Administración} -- Universidad del Bío-Bío. Formación en economía, gestión y análisis cuantitativo; memoria orientada al análisis empírico de la pobreza desde un enfoque multidimensional.
+\end{tabularx}
+
+
+
+\vspace{0.5em}
+
+\section{Certificaciones y Cursos}
+
+\begin{itemize}
+\item \textbf{Certificación en Compras Públicas Nivel Básico 2025} -- Dirección ChileCompra (dic. 2025)
+\item \textbf{Data Storytelling para Visualización de Datos} -- Escuela de Postgrado y Educación Continua, Facultad de Ciencias Físicas y Matemáticas, Universidad de Chile (dic. 2025)
+\item \textbf{BigQuery for Data Analysts} -- Google (ago. 2025)
+\item \textbf{BigQuery for Machine Learning} -- Google (ago. 2025)
+\item \textbf{Build a Data Warehouse with BigQuery} -- Google (ago. 2025)
+\item \textbf{Inteligencia Artificial y Deep Learning desde cero en Python} -- Udemy (nov. 2024)
+\item \textbf{Text Mining, Scraping and Sentiment Analysis with R} -- Udemy (feb. 2017)
+\end{itemize}
+
+\vspace{0.5em}
+
+\section{Publicaciones Académicas (Web of Science)}
+
+\begin{itemize}
+\item Romo-Muñoz, R. A., Cabas-Monje, J. H., \textbf{Garrido-Henríquez, H. M.}, \& Gil, J. M. (2017). Heterogeneity and nonlinearity in consumers' preferences: An application to the olive oil shopping behavior in Chile. \textit{PLoS One}, 12(9), e0184585.
+\item Romo-Muñoz, R., Dote-Pardo, J., \textbf{Garrido-Henríquez, H.}, Araneda-Flores, J., \& Gil, J. M. (2019). Blueberry consumption and healthy lifestyles in an emerging market. \textit{Spanish Journal of Agricultural Research}, 17(4), e0111.
+\item Cabas Monje, J., Vallejos Cartes, R., \& \textbf{Garrido-Henríquez, H. M.} (2015). Reconfiguración de la pobreza en Chile: un análisis comparativo entre los espacios rurales y urbanos. \textit{Cuadernos de Desarrollo Rural}, 12(75), 99-122.
+\item Romo-Muñoz, R. A., Monje-Sanhueza, R., \textbf{Garrido-Henríquez, H.}, \& Gil, J. M. (2020). Key market values for bottled wine in an emerging market: product attributes or business strategy? \textit{Applied Economics}, 52(34), 3669-3679.
+\end{itemize}
+
+\vspace{0.5em}
+
+\section{Información Adicional}
+
+\textbf{Idiomas:} Español (nativo), Inglés (intermedio) 

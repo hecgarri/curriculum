@@ -1,0 +1,83 @@
+% Paquetes adicionales
+\usepackage{fontspec}
+\usepackage{fontawesome5}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{tikz}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{paracol}
+\usepackage{graphicx}
+
+% Mejoras de maquetación (PDF en 2 columnas)
+% Nota: rmarkdown/pandoc puede cargar microtype; no lo cargamos aquí para evitar option clash.
+
+% Evita overfull de forma conservadora en textos largos / 2 columnas
+\emergencystretch=1.5em
+\sloppy
+
+% Control fino de espacios verticales
+\setlength{\parskip}{0.25em}
+\setlength{\parindent}{0pt}
+
+% ============================================
+% TEMA CORPORATIVO - Azul Marino + Gris
+% ============================================
+\definecolor{primary}{RGB}{26, 54, 93}        % Azul marino profundo
+\definecolor{accent}{RGB}{41, 82, 138}        % Azul medio corporativo
+\definecolor{heading}{RGB}{26, 54, 93}        % Títulos
+\definecolor{emphasis}{RGB}{44, 55, 70}       % Texto destacado
+\definecolor{body}{RGB}{60, 60, 60}           % Texto cuerpo
+\definecolor{lightgray}{RGB}{180, 180, 180}   % Gris claro para elementos
+\definecolor{skillbg}{RGB}{240, 242, 245}     % Fondo skills
+\definecolor{tagbg}{RGB}{235, 240, 248}       % Fondo tags (azul muy sutil)
+
+% Configuración de hipervínculos
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  urlcolor=accent,
+  pdfborder={0 0 0}
+}
+
+% Formato de secciones - estilo moderno con línea
+\titleformat{\section}{\Large\bfseries\color{heading}}{}{0em}{}[\color{accent}\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries\color{primary}}{}{0em}{}
+\titlespacing*{\section}{0pt}{0.9em}{0.5em}
+\titlespacing*{\subsection}{0pt}{0.6em}{0.25em}
+\setlist[itemize]{itemsep=1pt, topsep=2pt, parsep=0pt, partopsep=0pt, leftmargin=1.2em}
+
+% Comando para barras de habilidad - estilo moderno
+\newcommand{\cvskill}[2]{%
+  \textcolor{emphasis}{\textbf{#1}}\hfill%
+  \foreach \x in {1,...,5}{%
+    \ifdim \x pt > #2 pt%
+      \textcolor{lightgray}{\faCircle}%
+    \else%
+      \textcolor{accent}{\faCircle}%
+    \fi%
+  }\par\vspace{2pt}%
+}
+
+% Comando para entradas de experiencia - más limpio
+\newcommand{\cvevent}[4]{%
+  {\large\textbf{\textcolor{primary}{#1}}}\hfill{\small\textcolor{accent}{\faCalendar*~#2}}\\%
+  \textit{\textcolor{emphasis}{#3}}\hfill{\small\textcolor{body}{#4}}\par\vspace{3pt}%
+}
+
+% Comando para tags - estilo pill moderno
+\newcommand{\cvtag}[1]{%
+  \tikz[baseline]\node[anchor=base,fill=tagbg,draw=accent!30,rounded corners=3pt,inner xsep=5pt,inner ysep=2pt,text height=1.1em,text depth=.15em,font=\footnotesize]{\textcolor{primary}{#1}};\hspace{2pt}%
+}
+
+% Separación vertical mínima entre líneas de tags
+\newcommand{\cvtagbreak}{\par\vspace{2pt}}
+
+% Sin numeración de páginas
+\pagenumbering{gobble}
+
+% Fuente principal - Trebuchet MS (moderna sans-serif)
+\setmainfont{Trebuchet MS}
