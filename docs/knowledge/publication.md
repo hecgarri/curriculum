@@ -1,7 +1,7 @@
 ---
 type: architecture
 title: CV versionado y publicación en Cloud Storage
-status: publicador-habilitado
+status: publicado
 ---
 # Una fuente editorial para web y PDF
 
@@ -24,13 +24,15 @@ Solo `python -m scripts.publish --apply` publica. Sin ese argumento es una simul
 3. Revisar `dist/cv.pdf` y `dist/cv.json`; ensayar `uv run python -m scripts.publish --dry-run`.
 4. Publicar manualmente con el workflow `Generar y publicar CV`, desde `main`, indicando versión y `publish=true`. Cada ejecución valida, genera artefactos y solo entonces entra al entorno GitHub `production`. El entorno debe configurarse con revisión requerida y acceso exclusivo a main antes de habilitar la primera publicación.
 
-La autenticación usa OIDC/WIF sin claves permanentes ni Secret Manager. Su Terraform vive en `blog_project`, con confianza limitada al ID del repositorio y propietario, rama main, workflow exacto, evento manual y entorno production. El autor aprobó explícitamente su aplicación: el 2026-11-09 UTC se crearon los ocho recursos previstos, sin modificar ni eliminar recursos existentes. Todavía no se ha publicado el CV de esta integración ni activado la lectura en el blog.
+La autenticación usa OIDC/WIF sin claves permanentes ni Secret Manager. Su Terraform vive en `blog_project`, con confianza limitada al ID del repositorio y propietario, rama main, workflow exacto, evento manual y entorno production. El autor aprobó explícitamente su aplicación: el 2026-11-09 UTC se crearon los ocho recursos previstos, sin modificar ni eliminar recursos existentes.
+
+El autor autorizó completar la publicación el 2026-11-09. El workflow [42555378119](https://github.com/hecgarri/curriculum/actions/runs/42555378119) generó la revisión desde `72013b9`; se comprobaron el PDF de cuatro páginas, el JSON y sus hashes. El workflow manual [42555652656](https://github.com/hecgarri/curriculum/actions/runs/42555652656), aprobado bajo esa autorización, publicó la versión `2026-11-09` en `releases/2026-11-09-72013b973807-c931ad5fdc96/`. Se comprobaron anónimamente ambos archivos públicos y sus hashes. El PDF histórico de febrero permanece intacto.
 
 El blog verifica integridad y contrato, sirve el contenido desde memoria durante cinco minutos y enlaza el PDF público de esa misma versión. Una instancia que ya tenga una versión válida puede reutilizarla hasta 24 horas ante fallos; los reintentos se limitan a uno por minuto. Una instancia nueva sin copia válida devuelve 503 si falla Storage; no mezcla datos antiguos de DB con el PDF nuevo.
 
 ## Activación y recuperación
 
-El plan de permisos revisado ya está aplicado en el repositorio del blog. Falta publicar y comprobar ambos artefactos; después activar `CV_MANIFEST_URL` y desplegar el blog mediante su flujo Terraform. Hasta entonces el sitio mantiene su comportamiento anterior y no requiere cambios en PostgreSQL.
+El plan de permisos está aplicado y los artefactos publicados y comprobados. El blog activa `CV_MANIFEST_URL` al desplegar su frontend y backend revisados mediante el flujo Terraform. No requiere cambios en PostgreSQL.
 
 Para volver atrás, seleccionar un `manifest.json` histórico, comprobar sus artefactos y sustituir solamente `current.json` con una escritura condicionada por su generación. Esta recuperación es operativa y deliberada; no elimina versiones ni reutiliza la URL histórica `cv/cv_hector.pdf`. El procedimiento automatizado está en `scripts.restore`.
 

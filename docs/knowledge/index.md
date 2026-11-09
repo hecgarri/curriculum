@@ -5,7 +5,7 @@ okf_version: "0.2"
 
 ## Generación y publicación
 
-- [Contrato con el blog, permisos habilitados y publicación del CV](publication.md)
+- [Contrato con el blog y CV publicado en Cloud Storage](publication.md)
 
 ## Historial
 
