@@ -1,7 +1,7 @@
 ---
 type: architecture
 title: CV versionado y publicación en Cloud Storage
-status: preparado-localmente
+status: publicador-habilitado
 ---
 # Una fuente editorial para web y PDF
 
@@ -24,13 +24,13 @@ Solo `python -m scripts.publish --apply` publica. Sin ese argumento es una simul
 3. Revisar `dist/cv.pdf` y `dist/cv.json`; ensayar `uv run python -m scripts.publish --dry-run`.
 4. Publicar manualmente con el workflow `Generar y publicar CV`, desde `main`, indicando versión y `publish=true`. Cada ejecución valida, genera artefactos y solo entonces entra al entorno GitHub `production`. El entorno debe configurarse con revisión requerida y acceso exclusivo a main antes de habilitar la primera publicación.
 
-La autenticación usa OIDC/WIF sin claves permanentes ni Secret Manager. Su Terraform vive en `blog_project`, con confianza limitada al ID del repositorio y propietario, rama main, workflow exacto, evento manual y entorno production. No está aplicado ni se ha publicado esta integración.
+La autenticación usa OIDC/WIF sin claves permanentes ni Secret Manager. Su Terraform vive en `blog_project`, con confianza limitada al ID del repositorio y propietario, rama main, workflow exacto, evento manual y entorno production. El autor aprobó explícitamente su aplicación: el 2026-11-09 UTC se crearon los ocho recursos previstos, sin modificar ni eliminar recursos existentes. Todavía no se ha publicado el CV de esta integración ni activado la lectura en el blog.
 
 El blog verifica integridad y contrato, sirve el contenido desde memoria durante cinco minutos y enlaza el PDF público de esa misma versión. Una instancia que ya tenga una versión válida puede reutilizarla hasta 24 horas ante fallos; los reintentos se limitan a uno por minuto. Una instancia nueva sin copia válida devuelve 503 si falla Storage; no mezcla datos antiguos de DB con el PDF nuevo.
 
 ## Activación y recuperación
 
-Primero aplicar el plan de permisos revisado en el repositorio del blog, publicar y comprobar ambos artefactos; después activar `CV_MANIFEST_URL` y desplegar el blog mediante su flujo Terraform. Hasta entonces el sitio mantiene su comportamiento anterior y no requiere cambios en PostgreSQL.
+El plan de permisos revisado ya está aplicado en el repositorio del blog. Falta publicar y comprobar ambos artefactos; después activar `CV_MANIFEST_URL` y desplegar el blog mediante su flujo Terraform. Hasta entonces el sitio mantiene su comportamiento anterior y no requiere cambios en PostgreSQL.
 
 Para volver atrás, seleccionar un `manifest.json` histórico, comprobar sus artefactos y sustituir solamente `current.json` con una escritura condicionada por su generación. Esta recuperación es operativa y deliberada; no elimina versiones ni reutiliza la URL histórica `cv/cv_hector.pdf`. El procedimiento automatizado está en `scripts.restore`.
 
@@ -38,4 +38,4 @@ No se añade un servicio permanente. Las peticiones de Storage y la transferenci
 
 ## Validación inicial
 
-Diez pruebas de generación, integridad, publicación condicionada, simulación y recuperación pasan sin credenciales ni GCP. Ruff y el formato pasan. Se compiló un PDF de cuatro páginas con Tectonic 0.17.0 y Liberation Sans, con revisión visual de la primera página. El blog valida el mismo contrato y su plan real contempla ocho altas de identidad/permisos, sin modificar ni eliminar infraestructura existente; pendiente de aprobación para aplicar.
+Diez pruebas de generación, integridad, publicación condicionada, simulación y recuperación pasan sin credenciales ni GCP. Ruff y el formato pasan. Se compiló un PDF de cuatro páginas con Tectonic 0.17.0 y Liberation Sans, con revisión visual de la primera página. El blog valida el mismo contrato y su plan de ocho altas de identidad/permisos ya fue autorizado y aplicado, sin modificar ni eliminar infraestructura existente.
