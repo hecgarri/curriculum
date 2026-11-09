@@ -1,0 +1,422 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "location": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "website": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "linkedin": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "github": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "maxItems": 500
+        }
+      },
+      "required": [
+        "name",
+        "title",
+        "summary",
+        "email",
+        "location",
+        "website",
+        "linkedin",
+        "github",
+        "languages"
+      ],
+      "additionalProperties": false
+    },
+    "experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "company": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "period": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "bullets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "maxLength": 20000
+                },
+                "order": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "text",
+                "order"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 500
+          },
+          "highlights": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "maxLength": 20000
+                },
+                "order": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "text",
+                "order"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 500
+          }
+        },
+        "required": [
+          "role",
+          "company",
+          "period",
+          "order",
+          "bullets",
+          "highlights"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "teaching": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "institution": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "period": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "courses": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "programs": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "institution",
+          "period",
+          "courses",
+          "programs",
+          "order"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tech": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 20000
+            },
+            "maxItems": 500
+          }
+        },
+        "required": [
+          "name",
+          "url",
+          "description",
+          "order",
+          "tech"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "maxLength": 20000
+                },
+                "level": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1,
+                  "maximum": 5
+                },
+                "order": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "name",
+                "level",
+                "order"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 500
+          }
+        },
+        "required": [
+          "name",
+          "order",
+          "skills"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "text",
+          "order"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "place": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "year": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "title",
+          "place",
+          "year",
+          "description",
+          "order"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "org": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "year": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "title",
+          "org",
+          "year",
+          "order"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "publications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "authors": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "venue": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "year": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "title",
+          "authors",
+          "venue",
+          "year",
+          "url",
+          "order"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    }
+  },
+  "required": [
+    "schema_version",
+    "profile",
+    "experience",
+    "teaching",
+    "projects",
+    "skills",
+    "methods",
+    "education",
+    "certifications",
+    "publications"
+  ],
+  "additionalProperties": false
+}

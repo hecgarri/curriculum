@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.5cm,top=1.8cm,bottom=1.8cm]{geometry}
+((( preamble )))
+\hypersetup{hypertexnames=false}
+\begin{document}
+\begin{center}
+{\Huge\bfseries\color{heading} ((( cv.profile.name|tex )))}\\[6pt]
+{\large\color{accent} ((( cv.profile.title|tex )))}\\[10pt]
+((( cv.profile.location|tex ))) \quad ((( cv.profile.email|tex )))\\[3pt]
+\href{((( cv.profile.website|tex )))}{((( cv.profile.website|tex )))} \quad
+\href{((( cv.profile.linkedin|tex )))}{LinkedIn} \quad
+\href{((( cv.profile.github|tex )))}{GitHub}
+\end{center}
+\section{Perfil Profesional}
+((( cv.profile.summary|tex )))
+\setlength{\columnsep}{1.8em}
+\begin{paracol}{2}
+\section{Habilidades Técnicas}
+((* for category in cv.skills *))
+\subsection{((( category.name|tex )))}
+((* for skill in category.skills *))
+((* if skill.level is not none *))
+\cvskill{((( skill.name|tex )))}{((( skill.level )))}
+((* else *))
+\cvtag{((( skill.name|tex )))}
+((* endif *))
+((* endfor *))
+\par\vspace{0.35em}
+((* endfor *))
+\subsection{Métodos Analíticos}
+\begin{itemize}
+((* for method in cv.methods *))
+\item ((( method.text|tex )))
+((* endfor *))
+\end{itemize}
+\switchcolumn
+\section{Experiencia Profesional}
+((* for job in cv.experience *))
+\cvevent{((( job.role|tex )))}{((( job.period|tex )))}{((( job.company|tex )))}{}
+((* if job.bullets *))
+\begin{itemize}
+((* for bullet in job.bullets *))
+\item ((( bullet.text|tex )))
+((* endfor *))
+\end{itemize}
+((* endif *))
+((* if job.highlights *))
+\textbf{Impacto y proyectos destacados:}
+\begin{itemize}
+((* for bullet in job.highlights *))
+\item ((( bullet.text|tex )))
+((* endfor *))
+\end{itemize}
+((* endif *))
+\vspace{0.35em}
+((* endfor *))
+\section{Docencia Universitaria}
+((* for job in cv.teaching *))
+\cvevent{Docencia}{((( job.period|tex )))}{((( job.institution|tex )))}{}
+Asignaturas: ((( job.courses|tex )))\par
+Carreras: ((( job.programs|tex )))\par\vspace{0.3em}
+((* endfor *))
+\end{paracol}
+\section{Educación}
+((* for item in cv.education *))
+\subsection{((( item.title|tex )))}
+((( item.place|tex ))) \hfill ((( item.year|tex )))\par
+((( item.description|tex )))
+((* endfor *))
+\section{Proyectos}
+((* for project in cv.projects *))
+\subsection{((( project.name|tex )))}
+((* if project.url *))\href{((( project.url|tex )))}{((( project.url|tex )))}\par{}((* endif *))
+((( project.description|tex )))\par
+((* for tech in project.tech *))\cvtag{((( tech|tex )))} ((* endfor *))\par{}
+((* endfor *))
+\section{Certificaciones y Cursos}
+\begin{itemize}
+((* for item in cv.certifications *))
+\item \textbf{((( item.title|tex )))} --- ((( item.org|tex ))) ((( item.year|tex )))
+((* endfor *))
+\end{itemize}
+\section{Publicaciones Académicas}
+\begin{itemize}
+((* for item in cv.publications *))
+\item ((( item.authors|tex ))) ((( item.year|tex ))). ((( item.title|tex ))). \textit{((( item.venue|tex )))}.
+((* if item.url *))\href{((( item.url|tex )))}{((( item.url|tex )))}((* endif *))
+((* endfor *))
+\end{itemize}
+\section{Información Adicional}
+\textbf{Idiomas:} ((( cv.profile.languages|join(', ')|tex )))
+\end{document}

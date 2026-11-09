@@ -1,0 +1,15 @@
+[project]
+name = "curriculum"
+version = "0.1.0"
+description = "CV versionado: datos, plantilla LaTeX y publicación en Cloud Storage"
+requires-python = ">=3.12"
+dependencies = ["google-cloud-storage>=3,<4", "jinja2>=3.1,<4", "jsonschema>=4.23,<5"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
