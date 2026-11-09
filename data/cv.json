@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Héctor Garrido Henríquez",
+    "title": "Ciencia de datos · Estadística · Ingeniería de datos",
+    "summary": "Combino estadística, machine learning e ingeniería de datos. Desde septiembre de 2026 soy Ingeniero de datos en ChileCompra, donde antes trabajé como Analista de Estudios (Data Scientist). Mi trayectoria reúne investigación aplicada, docencia universitaria y desarrollo de productos de datos, desde el análisis cuantitativo hasta su implementación en producción.",
+    "email": "hectorgarridohenriquez@gmail.com",
+    "location": "Santiago, Chile",
+    "website": "https://hectorgarrido.cl",
+    "linkedin": "https://www.linkedin.com/in/hectorgarridohenriquez",
+    "github": "https://github.com/hecgarri",
+    "languages": [
+      "Español (nativo)",
+      "Inglés (intermedio)"
+    ]
+  },
+  "experience": [
+    {
+      "role": "Ingeniero de datos",
+      "company": "Dirección de Compras y Contratación Pública (ChileCompra)",
+      "period": "Sep 2026 — Actualidad",
+      "order": 0,
+      "bullets": [
+        {
+          "text": "Pipelines ETL/ELT y Data Warehouse institucional.",
+          "order": 1
+        },
+        {
+          "text": "Soluciones con BigQuery, Cloud Run, Cloud Composer y Dataflow; calidad, trazabilidad y despliegue en producción.",
+          "order": 2
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "role": "Analista de Estudios (Data Scientist)",
+      "company": "Dirección de Compras y Contratación Pública (ChileCompra)",
+      "period": "Oct 2023 — Ago 2026",
+      "order": 1,
+      "bullets": [
+        {
+          "text": "Estadística, econometría y machine learning para estudios, indicadores, modelos predictivos y automatización de procesos analíticos.",
+          "order": 1
+        }
+      ],
+      "highlights": [
+        {
+          "text": "Transformación de procesos analíticos manuales en pipelines productivos reproducibles",
+          "order": 1
+        },
+        {
+          "text": "Estandarización metodológica de métricas estratégicas con consistencia temporal",
+          "order": 2
+        },
+        {
+          "text": "Implementación de herramientas de exploración mediante NLP y búsqueda semántica",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "role": "Analista Mercado Laboral - Observatorio Laboral de Ñuble",
+      "company": "Observatorio Laboral de Ñuble / Universidad del Bío-Bío",
+      "period": "Ene 2017 — Ene 2022",
+      "order": 2,
+      "bullets": [
+        {
+          "text": "Estudios cuantitativos y cualitativos del mercado laboral regional; diseño y análisis de encuestas.",
+          "order": 1
+        },
+        {
+          "text": "Análisis de microdatos CASEN, ENE y ESI; indicadores laborales, demográficos y sectoriales.",
+          "order": 2
+        },
+        {
+          "text": "Elaboración de reportes, visualizaciones y presentaciones para instituciones públicas y otros actores regionales.",
+          "order": 3
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "role": "Asistente de Investigación",
+      "company": "Magíster en Gestión de Empresas / Universidad del Bío-Bío",
+      "period": "Mar 2018 — Ago 2018 (6 meses)",
+      "order": 3,
+      "bullets": [
+        {
+          "text": "Investigación en Economía Laboral y Economía Agraria",
+          "order": 1
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "role": "Práctica Profesional II",
+      "company": "Entel",
+      "period": "Ene 2014 — Mar 2014",
+      "order": 4,
+      "bullets": [
+        {
+          "text": "Análisis econométrico de KPI comerciales y operacionales para la Gerencia Zonal Metropolitana; procesamiento y presentación de información.",
+          "order": 1
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "role": "Práctica Profesional I",
+      "company": "Instituto de Investigaciones Agropecuarias - INIA",
+      "period": "Ene 2013 — Mar 2013",
+      "order": 5,
+      "bullets": [
+        {
+          "text": "Levantamiento y modelamiento BPMN de procesos administrativos del Departamento de Recursos Humanos.",
+          "order": 1
+        }
+      ],
+      "highlights": []
+    },
+    {
+      "role": "Ayudante de Cátedra",
+      "company": "Departamento de Ciencias Básicas, Universidad del Bío-Bío",
+      "period": "Ago 2011 — Dic 2012",
+      "order": 6,
+      "bullets": [
+        {
+          "text": "Apoyo docente en Métodos Cuantitativos, Cálculo II y Matemáticas III para Contador Público y Auditor e Ingeniería Comercial.",
+          "order": 1
+        }
+      ],
+      "highlights": []
+    }
+  ],
+  "teaching": [
+    {
+      "institution": "Universidad del Bío-Bío",
+      "period": "Jul 2014 — Dic 2021 (7+ años)",
+      "courses": "Econometría, Estadística, Cálculo, Taller Integrado, Introducción a la Economía, Microeconomía",
+      "programs": "Ing. Comercial, Ing. Civil Informática, Contador Público y Auditor",
+      "order": 1
+    },
+    {
+      "institution": "Universidad Católica del Maule",
+      "period": "Ago 2020 — Dic 2021",
+      "courses": "Desarrollo Económico",
+      "programs": "Trabajo Social",
+      "order": 2
+    },
+    {
+      "institution": "Universidad Católica de la Santísima Concepción",
+      "period": "Mar 2018 — Dic 2019",
+      "courses": "Economía, Microeconomía, Macroeconomía y Economía Internacional",
+      "programs": "Ingeniería en Administración de Empresas y Técnico en Administración",
+      "order": 3
+    }
+  ],
+  "projects": [
+    {
+      "name": "Blog Personal + Motor RAG",
+      "url": "https://github.com/hecgarri/blog_project",
+      "description": "Aplicación web full-stack con Django + React desplegada en Google Cloud Run. Implementa motor de Retrieval-Augmented Generation (RAG) con Vertex AI (Gemini 2.5) que permite búsqueda semántica sobre el contenido del blog mediante embeddings vectoriales (text-embedding-005, 768 dimensiones) almacenados en PostgreSQL con extensión pgvector. El chatbot impersona al autor respondiendo preguntas sobre artículos publicados, utilizando caché semántico y generación asistida por contexto. Incluye sistema de autenticación JWT, renderizado de contenido Markdown con soporte para ecuaciones (KaTeX), y arquitectura serverless con Cloud Storage para media.",
+      "tech": [
+        "Django",
+        "React",
+        "Vertex AI",
+        "PostgreSQL",
+        "Cloud Run",
+        "NLP",
+        "RAG"
+      ],
+      "order": 1
+    },
+    {
+      "name": "manageDW — Data Warehouse SII Chile",
+      "url": "https://github.com/hecgarri/manageDW",
+      "description": "Paquete R para crear y administrar un Data Warehouse con datos del Servicio de Impuestos Internos (SII) de Chile. Implementa arquitectura R6 con pipeline ETL completo, esquema estrella en PostgreSQL e imputación estadística IPF multi-variable. Incluye dashboard interactivo Shiny para análisis estratégico de actividades económicas, con scoring decisional, análisis temporal y distribución geográfica.",
+      "tech": [
+        "R",
+        "R6",
+        "Shiny",
+        "PostgreSQL",
+        "ETL",
+        "Star Schema",
+        "IPF"
+      ],
+      "order": 2
+    },
+    {
+      "name": "AsymmetryAnalysis — Transmisión Asimétrica de Precios",
+      "url": "https://github.com/hecgarri/tesis_master",
+      "description": "Pipeline ETL y paquete R especializado para análisis econométrico de transmisión de precios en mercados agroalimentarios chilenos. Implementa modelos TVECM (Threshold Vector Error Correction Model) con clases R6, matching semántico de productos mediante SBERT, y esquema de datos tipo Star Schema con PostgreSQL. Corresponde al desarrollo técnico de la tesis de Magíster, integrando descarga automática desde API CKAN-ODEPA, tests de raíz unitaria y cointegración (ADF, PP, KPSS, Johansen), y generación automatizada de reportes PDF.",
+      "tech": [
+        "R",
+        "TVECM",
+        "Econometría",
+        "SBERT",
+        "PostgreSQL",
+        "CKAN API"
+      ],
+      "order": 3
+    },
+    {
+      "name": "YouTube Analytics DataMart",
+      "url": "https://github.com/hecgarri/blog_project",
+      "description": "DataMart de dos capas (raw + dimensional) construido sobre la YouTube Data API v3 para análisis estratégico de canales propios y competidores. Implementa ETL automatizado con Cloud Scheduler diario, modelo dimensional con tablas de hechos y dimensiones en PostgreSQL, y dashboard interactivo en React con Recharts para visualización de evolución de métricas, análisis de tags y benchmarking. Desplegado en Google Cloud Run con arquitectura serverless.",
+      "tech": [
+        "Python",
+        "Django",
+        "YouTube Data API v3",
+        "PostgreSQL",
+        "React",
+        "Recharts",
+        "Cloud Scheduler",
+        "Cloud Run",
+        "ETL",
+        "DataMart"
+      ],
+      "order": 4
+    }
+  ],
+  "skills": [
+    {
+      "name": "Lenguajes & Herramientas",
+      "order": 1,
+      "skills": [
+        {
+          "name": "R",
+          "level": 5,
+          "order": 1
+        },
+        {
+          "name": "Python",
+          "level": 5,
+          "order": 2
+        },
+        {
+          "name": "SQL",
+          "level": 4,
+          "order": 3
+        },
+        {
+          "name": "Git / GitHub / Azure DevOps",
+          "level": 3,
+          "order": 4
+        },
+        {
+          "name": "Power BI",
+          "level": 3,
+          "order": 5
+        },
+        {
+          "name": "Google Cloud Platform",
+          "level": 3,
+          "order": 6
+        },
+        {
+          "name": "Docker",
+          "level": 2,
+          "order": 7
+        }
+      ]
+    },
+    {
+      "name": "Ecosistema R",
+      "order": 2,
+      "skills": [
+        {
+          "name": "tidyverse",
+          "level": null,
+          "order": 1
+        },
+        {
+          "name": "data.table",
+          "level": null,
+          "order": 2
+        },
+        {
+          "name": "ggplot2",
+          "level": null,
+          "order": 3
+        },
+        {
+          "name": "plotly",
+          "level": null,
+          "order": 4
+        },
+        {
+          "name": "Shiny",
+          "level": null,
+          "order": 5
+        },
+        {
+          "name": "R6",
+          "level": null,
+          "order": 6
+        },
+        {
+          "name": "devtools",
+          "level": null,
+          "order": 7
+        },
+        {
+          "name": "roxygen2",
+          "level": null,
+          "order": 8
+        },
+        {
+          "name": "testthat",
+          "level": null,
+          "order": 9
+        },
+        {
+          "name": "Rmarkdown",
+          "level": null,
+          "order": 10
+        },
+        {
+          "name": "knitr",
+          "level": null,
+          "order": 11
+        },
+        {
+          "name": "DBI",
+          "level": null,
+          "order": 12
+        },
+        {
+          "name": "odbc",
+          "level": null,
+          "order": 13
+        },
+        {
+          "name": "glue",
+          "level": null,
+          "order": 14
+        },
+        {
+          "name": "bigqueryr",
+          "level": null,
+          "order": 15
+        },
+        {
+          "name": "sparklyr",
+          "level": null,
+          "order": 16
+        },
+        {
+          "name": "future",
+          "level": null,
+          "order": 17
+        },
+        {
+          "name": "furrr",
+          "level": null,
+          "order": 18
+        },
+        {
+          "name": "caret",
+          "level": null,
+          "order": 19
+        },
+        {
+          "name": "randomForest",
+          "level": null,
+          "order": 20
+        },
+        {
+          "name": "forecast",
+          "level": null,
+          "order": 21
+        },
+        {
+          "name": "prophet",
+          "level": null,
+          "order": 22
+        },
+        {
+          "name": "plm",
+          "level": null,
+          "order": 23
+        },
+        {
+          "name": "vars",
+          "level": null,
+          "order": 24
+        },
+        {
+          "name": "AER",
+          "level": null,
+          "order": 25
+        },
+        {
+          "name": "survey",
+          "level": null,
+          "order": 26
+        }
+      ]
+    },
+    {
+      "name": "Ecosistema Python",
+      "order": 3,
+      "skills": [
+        {
+          "name": "pandas",
+          "level": null,
+          "order": 1
+        },
+        {
+          "name": "numpy",
+          "level": null,
+          "order": 2
+        },
+        {
+          "name": "scikit-learn",
+          "level": null,
+          "order": 3
+        },
+        {
+          "name": "statsmodels",
+          "level": null,
+          "order": 4
+        },
+        {
+          "name": "TensorFlow",
+          "level": null,
+          "order": 5
+        },
+        {
+          "name": "PyTorch",
+          "level": null,
+          "order": 6
+        },
+        {
+          "name": "transformers",
+          "level": null,
+          "order": 7
+        },
+        {
+          "name": "sentence-transformers",
+          "level": null,
+          "order": 8
+        },
+        {
+          "name": "google-generativeai",
+          "level": null,
+          "order": 9
+        },
+        {
+          "name": "onnx",
+          "level": null,
+          "order": 10
+        },
+        {
+          "name": "onnxruntime",
+          "level": null,
+          "order": 11
+        },
+        {
+          "name": "scrapy",
+          "level": null,
+          "order": 12
+        },
+        {
+          "name": "selenium",
+          "level": null,
+          "order": 13
+        },
+        {
+          "name": "Django",
+          "level": null,
+          "order": 14
+        },
+        {
+          "name": "DRF",
+          "level": null,
+          "order": 15
+        },
+        {
+          "name": "gunicorn",
+          "level": null,
+          "order": 16
+        },
+        {
+          "name": "Airflow",
+          "level": null,
+          "order": 17
+        },
+        {
+          "name": "fastAPI",
+          "level": null,
+          "order": 18
+        }
+      ]
+    },
+    {
+      "name": "Bases de Datos & Cloud",
+      "order": 4,
+      "skills": [
+        {
+          "name": "SQL Server",
+          "level": null,
+          "order": 1
+        },
+        {
+          "name": "SQLite",
+          "level": null,
+          "order": 2
+        },
+        {
+          "name": "PostgreSQL",
+          "level": null,
+          "order": 3
+        },
+        {
+          "name": "MariaDB",
+          "level": null,
+          "order": 4
+        },
+        {
+          "name": "BigQuery",
+          "level": null,
+          "order": 5
+        },
+        {
+          "name": "Google Cloud Platform",
+          "level": null,
+          "order": 6
+        },
+        {
+          "name": "ODBC",
+          "level": null,
+          "order": 7
+        },
+        {
+          "name": "Data Warehouse",
+          "level": null,
+          "order": 8
+        },
+        {
+          "name": "ETL/ELT",
+          "level": null,
+          "order": 9
+        },
+        {
+          "name": "Diseño de datamarts",
+          "level": null,
+          "order": 10
+        },
+        {
+          "name": "Arquitectura analítica",
+          "level": null,
+          "order": 11
+        },
+        {
+          "name": "Nginx",
+          "level": null,
+          "order": 12
+        },
+        {
+          "name": "Docker Compose",
+          "level": null,
+          "order": 13
+        }
+      ]
+    },
+    {
+      "name": "Desarrollo de Software",
+      "order": 5,
+      "skills": [
+        {
+          "name": "AI-assisted development (Claude Code)",
+          "level": null,
+          "order": 1
+        },
+        {
+          "name": "Arquitectura modular",
+          "level": null,
+          "order": 2
+        },
+        {
+          "name": "Data Warehouse",
+          "level": null,
+          "order": 3
+        },
+        {
+          "name": "Diseño de pipelines",
+          "level": null,
+          "order": 4
+        },
+        {
+          "name": "APIs REST",
+          "level": null,
+          "order": 5
+        },
+        {
+          "name": "Django/DRF",
+          "level": null,
+          "order": 6
+        },
+        {
+          "name": "React",
+          "level": null,
+          "order": 7
+        },
+        {
+          "name": "Integración frontend-backend",
+          "level": null,
+          "order": 8
+        },
+        {
+          "name": "CLI / Scripting",
+          "level": null,
+          "order": 9
+        },
+        {
+          "name": "Version Control",
+          "level": null,
+          "order": 10
+        },
+        {
+          "name": "Testing",
+          "level": null,
+          "order": 11
+        },
+        {
+          "name": "Calidad de Datos",
+          "level": null,
+          "order": 12
+        },
+        {
+          "name": "Elaboración de paquetes en R/Python",
+          "level": null,
+          "order": 13
+        },
+        {
+          "name": "Desarrollo de aplicaciones shiny",
+          "level": null,
+          "order": 14
+        },
+        {
+          "name": "Programación orientada a objetos",
+          "level": null,
+          "order": 15
+        },
+        {
+          "name": "Prompt Engineering",
+          "level": null,
+          "order": 16
+        },
+        {
+          "name": "RAG",
+          "level": null,
+          "order": 17
+        },
+        {
+          "name": "Service Layer Pattern",
+          "level": null,
+          "order": 18
+        },
+        {
+          "name": "CI/CD / GitHub Actions",
+          "level": null,
+          "order": 19
+        },
+        {
+          "name": "MLOps / productionización",
+          "level": null,
+          "order": 20
+        }
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "text": "Econometría aplicada: modelos lineales y no lineales, variables instrumentales (IV), modelos de panel (FE/RE), modelos dinámicos, cointegración, VAR/VECM y extensiones con umbrales",
+      "order": 1
+    },
+    {
+      "text": "Modelos de elección discreta: logit y probit, conditional logit, mixed logit, heterogeneidad no observada y preferencias aleatorias",
+      "order": 2
+    },
+    {
+      "text": "Series de tiempo: ARIMA/SARIMA, modelos estructurales, forecasting multivariado y evaluación de desempeño predictivo",
+      "order": 3
+    },
+    {
+      "text": "Inferencia causal aplicada: diseños cuasi-experimentales, diferencias-en-diferencias, cohortes sintéticas y modelos hedónicos",
+      "order": 4
+    },
+    {
+      "text": "Machine Learning aplicado: modelos supervisados y no supervisados, regularización, selección de variables, validación cruzada",
+      "order": 5
+    },
+    {
+      "text": "Procesamiento de lenguaje natural (NLP) & GenAI: RAG con vectores semánticos (text-embedding-005), integración de modelos Gemini 2.5, búsqueda semántica y optimización de prompts",
+      "order": 6
+    },
+    {
+      "text": "Ingeniería de datos analítica: diseño de pipelines ETL/ELT reproducibles, Data Warehouse y DataMarts (Star Schema, arquitecturas de dos capas), orquestación con Cloud Scheduler, validación de datos, logging y control de calidad; experiencia con APIs externas (YouTube Data API v3, CKAN-ODEPA, BCCh, INE, SII)",
+      "order": 7
+    },
+    {
+      "text": "Análisis de encuestas y datos complejos: diseño muestral, factores de expansión, imputación estadística (IPF) y validación jerárquica",
+      "order": 8
+    },
+    {
+      "text": "Desarrollo asistido por IA: uso productivo de agentes Claude (Sonnet 4/Opus 4) en VSCode para desarrollo full-stack, optimización de flujos con LLMs (Prompt Engineering) y automatización de documentación (Document as Code)",
+      "order": 9
+    },
+    {
+      "text": "Visualización analítica y data storytelling orientado a soporte de decisiones",
+      "order": 10
+    }
+  ],
+  "education": [
+    {
+      "title": "Diplomado Machine Learning Aplicado",
+      "place": "Pontificia Universidad Católica de Chile",
+      "year": "2026",
+      "description": "Formación aplicada en machine learning y aprendizaje profundo para el desarrollo y evaluación de modelos.",
+      "order": 1
+    },
+    {
+      "title": "Magíster en Matemática, mención Estadística",
+      "place": "Universidad del Bío-Bío",
+      "year": "2015 – 2016",
+      "description": "Formación de postgrado en estadística, inferencia y modelamiento cuantitativo.",
+      "order": 2
+    },
+    {
+      "title": "Ingeniería Comercial",
+      "place": "Universidad del Bío-Bío",
+      "year": "2009 – 2013",
+      "description": "Formación en economía y administración, con énfasis en métodos cuantitativos y análisis de información.",
+      "order": 3
+    },
+    {
+      "title": "Doctorado en Economía — programa no concluido",
+      "place": "Universidad de Chile",
+      "year": "2023",
+      "description": "Estudios de doctorado en Economía realizados durante 2023. Programa no concluido.",
+      "order": 4
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Introduction to AI and Machine Learning on Google Cloud",
+      "org": "Google",
+      "year": "Jul 2026",
+      "order": 0
+    },
+    {
+      "title": "Data Storytelling para Visualización de Datos",
+      "org": "Universidad de Chile",
+      "year": "Dic 2025",
+      "order": 1
+    },
+    {
+      "title": "BigQuery for Data Analysts",
+      "org": "Google",
+      "year": "Ago 2025",
+      "order": 2
+    },
+    {
+      "title": "BigQuery for Machine Learning",
+      "org": "Google",
+      "year": "Ago 2025",
+      "order": 3
+    },
+    {
+      "title": "Build a Data Warehouse with BigQuery",
+      "org": "Google",
+      "year": "Ago 2025",
+      "order": 4
+    },
+    {
+      "title": "Inteligencia Artificial y Deep Learning desde cero en Python",
+      "org": "Udemy",
+      "year": "Nov 2024",
+      "order": 5
+    },
+    {
+      "title": "Text Mining, Scraping and Sentiment Analysis with R",
+      "org": "Udemy",
+      "year": "Feb 2017",
+      "order": 6
+    },
+    {
+      "title": "Fluidez de Duolingo en inglés: Intermedio (Estimado)",
+      "org": "Duolingo",
+      "year": "Nov 2016",
+      "order": 7
+    },
+    {
+      "title": "Certificación de Competencias en Compras Públicas Nivel Básico 2025",
+      "org": "Dirección ChileCompra",
+      "year": "Dic 2025 — vence Dic 2026",
+      "order": 8
+    }
+  ],
+  "publications": [
+    {
+      "title": "Heterogeneity and nonlinearity in consumers' preferences: An application to the olive oil shopping behavior in Chile",
+      "authors": "Romo-Muñoz, R. A., Cabas-Monje, J. H., Garrido-Henríquez, H. M., & Gil, J. M.",
+      "venue": "PLoS One, 12(9), e0184585",
+      "year": "2017",
+      "url": "https://doi.org/10.1371/journal.pone.0184585",
+      "order": 1
+    },
+    {
+      "title": "Blueberry consumption and healthy lifestyles in an emerging market",
+      "authors": "Romo-Muñoz, R., Dote-Pardo, J., Garrido-Henríquez, H., Araneda-Flores, J., & Gil, J. M.",
+      "venue": "Spanish Journal of Agricultural Research, 17(4), e0111",
+      "year": "2019",
+      "url": "https://doi.org/10.5424/sjar/2019174-14195",
+      "order": 2
+    },
+    {
+      "title": "Reconfiguración de la pobreza en Chile: un análisis comparativo entre los espacios rurales y urbanos",
+      "authors": "Cabas Monje, J., Vallejos Cartes, R., & Garrido-Henríquez, H. M.",
+      "venue": "Cuadernos de Desarrollo Rural, 12(75), 99-122",
+      "year": "2015",
+      "url": "http://dx.doi.org/10.11144/Javeriana.cdr12-75.rpcac",
+      "order": 3
+    },
+    {
+      "title": "Key market values for bottled wine in an emerging market: product attributes or business strategy?",
+      "authors": "Romo-Muñoz, R. A., Monje-Sanhueza, R., Garrido-Henríquez, H., & Gil, J. M.",
+      "venue": "Applied Economics, 52(34), 3669-3679",
+      "year": "2020",
+      "url": "https://doi.org/10.1080/00036846.2020.1717428",
+      "order": 4
+    }
+  ]
+}

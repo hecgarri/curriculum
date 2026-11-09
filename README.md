@@ -1,5 +1,21 @@
 # Currículum Vitae Automatizado
 
+> Integración actual: `data/cv.json` es la fuente versionada del CV. Python genera el PDF con el preámbulo LaTeX original y publica JSON + PDF en Cloud Storage para el blog. El RMarkdown que se describe más abajo se conserva como referencia histórica. Consulta [el contrato y la operación](docs/knowledge/publication.md).
+
+```bash
+uv sync --locked
+uv run make check
+# Revisar fuentes antes de confirmar cambios:
+uv run python -m scripts.build --version 2026-11-09 --tex-only
+# Después de confirmar en Git, con XeLaTeX y Trebuchet MS instalados:
+uv run python -m scripts.build --version 2026-11-09
+# Linux con fuente alternativa elegida explícitamente:
+uv run python -m scripts.build --version 2026-11-09 --font 'Liberation Sans' --engine tectonic
+uv run python -m scripts.publish --dry-run
+```
+
+El workflow manual puede generar y publicar desde `main`; requiere activar primero los permisos Terraform y revisar el PDF. No se publican cambios automáticamente al hacer push. No se instala ni ejecuta R para este nuevo flujo.
+
 Este repositorio contiene mi currículum vitae profesional generado automáticamente desde **RMarkdown** y compilado a PDF con **XeLaTeX**.
 
 ## 📄 Descripción
